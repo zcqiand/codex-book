@@ -736,131 +736,131 @@
     "source": null
   },
   {
-    "title": "代码清单23-1: 以 Profile 执行任务",
+    "title": "代码清单23-1: 最简 exec 调用",
     "lang": "bash",
     "chapter_file": "chapter-023.md",
     "line": 43,
-    "extracted_file": "src\\代码清单23-1_ 以 Profile 执行任务.sh",
+    "extracted_file": "src\\代码清单23-1_ 最简 exec 调用.sh",
     "source": null
   },
   {
-    "title": "代码清单23-2: 以 Profile 执行任务",
+    "title": "代码清单23-2: 捕获 exec 标准输出",
     "lang": "bash",
     "chapter_file": "chapter-023.md",
     "line": 49,
-    "extracted_file": "src\\代码清单23-2_ 以 Profile 执行任务.sh",
+    "extracted_file": "src\\代码清单23-2_ 捕获 exec 标准输出.sh",
     "source": null
   },
   {
-    "title": "代码清单23-3: 以 Profile 执行任务",
+    "title": "代码清单23-3: --ephemeral 无痕运行",
     "lang": "bash",
     "chapter_file": "chapter-023.md",
     "line": 55,
-    "extracted_file": "src\\代码清单23-3_ 以 Profile 执行任务.sh",
+    "extracted_file": "src\\代码清单23-3_ --ephemeral 无痕运行.sh",
     "source": null
   },
   {
-    "title": "代码清单23-4: 以 Profile 执行任务",
+    "title": "代码清单23-4: resume 续跑 session",
     "lang": "bash",
     "chapter_file": "chapter-023.md",
     "line": 61,
-    "extracted_file": "src\\代码清单23-4_ 以 Profile 执行任务.sh",
+    "extracted_file": "src\\代码清单23-4_ resume 续跑 session.sh",
     "source": null
   },
   {
-    "title": "代码清单23-5: 以 Profile 执行任务",
+    "title": "代码清单23-5: --cd 指定工作目录",
     "lang": "bash",
     "chapter_file": "chapter-023.md",
     "line": 74,
-    "extracted_file": "src\\代码清单23-5_ 以 Profile 执行任务.sh",
+    "extracted_file": "src\\代码清单23-5_ --cd 指定工作目录.sh",
     "source": null
   },
   {
-    "title": "代码清单23-6: 以 Profile 执行任务",
+    "title": "代码清单23-6: 管道传上下文",
     "lang": "bash",
     "chapter_file": "chapter-023.md",
     "line": 108,
-    "extracted_file": "src\\代码清单23-6_ 以 Profile 执行任务.sh",
+    "extracted_file": "src\\代码清单23-6_ 管道传上下文.sh",
     "source": null
   },
   {
-    "title": "代码清单23-7: 以 Profile 执行任务",
+    "title": "代码清单23-7: stdin 作完整 prompt",
     "lang": "bash",
     "chapter_file": "chapter-023.md",
     "line": 117,
-    "extracted_file": "src\\代码清单23-7_ 以 Profile 执行任务.sh",
+    "extracted_file": "src\\代码清单23-7_ stdin 作完整 prompt.sh",
     "source": null
   },
   {
-    "title": "代码清单23-8: 以 Profile 执行任务",
+    "title": "代码清单23-8: --json NDJSON 输出",
     "lang": "bash",
     "chapter_file": "chapter-023.md",
     "line": 131,
-    "extracted_file": "src\\代码清单23-8_ 以 Profile 执行任务.sh",
+    "extracted_file": "src\\代码清单23-8_ --json NDJSON 输出.sh",
     "source": null
   },
   {
-    "title": "代码清单23-9: 以 Profile 执行任务",
+    "title": "代码清单23-9: jq 解析 NDJSON 事件",
     "lang": "bash",
     "chapter_file": "chapter-023.md",
     "line": 147,
-    "extracted_file": "src\\代码清单23-9_ 以 Profile 执行任务.sh",
+    "extracted_file": "src\\代码清单23-9_ jq 解析 NDJSON 事件.sh",
     "source": null
   },
   {
-    "title": "代码清单23-10: 以 Profile 执行任务",
+    "title": "代码清单23-10: 最终消息写入文件",
     "lang": "bash",
     "chapter_file": "chapter-023.md",
     "line": 159,
-    "extracted_file": "src\\代码清单23-10_ 以 Profile 执行任务.sh",
+    "extracted_file": "src\\代码清单23-10_ 最终消息写入文件.sh",
     "source": null
   },
   {
-    "title": "代码清单23-11: 以 Profile 执行任务",
+    "title": "代码清单23-11: --output-schema 结构化输出",
     "lang": "bash",
     "chapter_file": "chapter-023.md",
     "line": 167,
-    "extracted_file": "src\\代码清单23-11_ 以 Profile 执行任务.sh",
+    "extracted_file": "src\\代码清单23-11_ --output-schema 结构化输出.sh",
     "source": null
   },
   {
-    "title": "代码清单23-12: 以 Profile 执行任务",
+    "title": "代码清单23-12: --add-dir 逐目录授权",
     "lang": "bash",
     "chapter_file": "chapter-023.md",
     "line": 241,
-    "extracted_file": "src\\代码清单23-12_ 以 Profile 执行任务.sh",
+    "extracted_file": "src\\代码清单23-12_ --add-dir 逐目录授权.sh",
     "source": null
   },
   {
-    "title": "代码清单23-13: 以 Profile 执行任务",
+    "title": "代码清单23-13: CI 中注入 API 密钥",
     "lang": "bash",
     "chapter_file": "chapter-023.md",
     "line": 254,
-    "extracted_file": "src\\代码清单23-13_ 以 Profile 执行任务.sh",
+    "extracted_file": "src\\代码清单23-13_ CI 中注入 API 密钥.sh",
     "source": null
   },
   {
-    "title": "代码清单23-14: 以 Profile 执行任务",
+    "title": "代码清单23-14: 保存仓库结构摘要",
     "lang": "bash",
     "chapter_file": "chapter-023.md",
     "line": 307,
-    "extracted_file": "src\\代码清单23-14_ 以 Profile 执行任务.sh",
+    "extracted_file": "src\\代码清单23-14_ 保存仓库结构摘要.sh",
     "source": null
   },
   {
-    "title": "代码清单23-15: 以 Profile 执行任务",
+    "title": "代码清单23-15: 提取 token 用量与回复",
     "lang": "bash",
     "chapter_file": "chapter-023.md",
     "line": 319,
-    "extracted_file": "src\\代码清单23-15_ 以 Profile 执行任务.sh",
+    "extracted_file": "src\\代码清单23-15_ 提取 token 用量与回复.sh",
     "source": null
   },
   {
-    "title": "代码清单23-16: 以 Profile 执行任务",
+    "title": "代码清单23-16: 安全 CI 审查脚本",
     "lang": "bash",
     "chapter_file": "chapter-023.md",
     "line": 336,
-    "extracted_file": "src\\代码清单23-16_ 以 Profile 执行任务.sh",
+    "extracted_file": "src\\代码清单23-16_ 安全 CI 审查脚本.sh",
     "source": null
   },
   {

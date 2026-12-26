@@ -1,3 +1,0 @@
-# Worktree 隔离配置（Codex CLI v2026-05+）
-[agents]
-worktree_isolation = true
