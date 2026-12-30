@@ -1,5 +1,15 @@
 # Codex from Basics to Project Practice - Code Listings
 
+## 📖 Buy the Book · 购买本书
+
+This repository is the companion code for the book. All editions & purchase links: **[https://author.xiangru.uk/books/codex](https://author.xiangru.uk/books/codex)**
+
+- Kindle (English): https://www.amazon.com/dp/B0HSLZWJRV
+- Kindle (日本語): https://www.amazon.co.jp/dp/B0HSLVJW73
+- Kindle（繁體中文）: https://www.amazon.com/dp/B0H3781RB9
+- Paperback (English): https://www.amazon.com/dp/B0HS98GF79
+- Paperback (日本語): https://www.amazon.co.jp/dp/B0HS8FBQBN
+
 English | [日本語](README.ja.md) | [简体中文](README.zh-CN.md) | [繁體中文](README.zh-TW.md) | [Deutsch](README.de.md) | [Español](README.es.md)
 
 ## About This Book
